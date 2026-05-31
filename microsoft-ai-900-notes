@@ -1,0 +1,318 @@
+# Microsoft Azure AI Fundamentals (AI-900) Notes
+
+## Introduction
+
+This repository contains my personal study notes, summaries, practice concepts, and key learnings for the Microsoft Azure AI Fundamentals (AI-900) certification. The AI-900 certification provides foundational knowledge of Artificial Intelligence (AI), Machine Learning (ML), Computer Vision, Natural Language Processing (NLP), Generative AI, and Microsoft Azure AI services.
+
+As a BTech Computer Science student, I created this repository to organize my learning journey and build a strong foundation in cloud-based AI technologies.
+
+---
+
+# What is Artificial Intelligence?
+
+Artificial Intelligence (AI) is the capability of a computer system to imitate human intelligence and perform tasks such as:
+
+* Learning from data
+* Problem solving
+* Pattern recognition
+* Decision making
+* Understanding language
+* Processing images and videos
+
+AI is used in many real-world applications including virtual assistants, recommendation systems, autonomous vehicles, chatbots, fraud detection systems, and healthcare solutions.
+
+---
+
+# Responsible AI Principles
+
+Microsoft emphasizes responsible development and deployment of AI systems.
+
+## Fairness
+
+AI systems should treat all users fairly and avoid bias.
+
+## Reliability and Safety
+
+AI solutions should operate consistently and safely under expected conditions.
+
+## Privacy and Security
+
+User data must be protected and handled securely.
+
+## Inclusiveness
+
+AI systems should support users with diverse backgrounds and abilities.
+
+## Transparency
+
+Users should understand how AI systems make decisions.
+
+## Accountability
+
+Organizations should be responsible for AI system outcomes.
+
+---
+
+# Machine Learning Fundamentals
+
+Machine Learning is a branch of AI that enables systems to learn patterns from data and make predictions without being explicitly programmed.
+
+## Supervised Learning
+
+Uses labeled datasets to train models.
+
+Examples:
+
+* Predicting house prices
+* Spam email detection
+* Student performance prediction
+
+### Classification
+
+Predicts categories or classes.
+
+Examples:
+
+* Pass or Fail
+* Spam or Not Spam
+* Fraud or Legitimate Transaction
+
+### Regression
+
+Predicts numerical values.
+
+Examples:
+
+* Temperature prediction
+* Sales forecasting
+* House price estimation
+
+## Unsupervised Learning
+
+Uses unlabeled data to identify hidden patterns.
+
+### Clustering
+
+Groups similar data points together.
+
+Examples:
+
+* Customer segmentation
+* Market analysis
+* Recommendation systems
+
+---
+
+# Computer Vision
+
+Computer Vision enables machines to understand and interpret visual information from images and videos.
+
+## Image Classification
+
+Identifies the primary object within an image.
+
+## Object Detection
+
+Locates and identifies multiple objects within an image.
+
+## Face Detection
+
+Detects human faces in images and videos.
+
+## Optical Character Recognition (OCR)
+
+Extracts printed or handwritten text from images.
+
+## Image Analysis
+
+Generates descriptions and extracts visual features from images.
+
+### Azure AI Vision Features
+
+* Image analysis
+* OCR
+* Face detection
+* Object detection
+* Image tagging
+
+---
+
+# Natural Language Processing (NLP)
+
+NLP allows computers to understand, analyze, and generate human language.
+
+## Sentiment Analysis
+
+Determines whether text expresses positive, negative, or neutral sentiment.
+
+Example:
+"I love Azure AI" → Positive
+
+## Language Detection
+
+Identifies the language of a given text.
+
+## Key Phrase Extraction
+
+Extracts important words and phrases from text.
+
+## Named Entity Recognition
+
+Identifies entities such as:
+
+* People
+* Organizations
+* Locations
+* Dates
+
+## Text Summarization
+
+Generates concise summaries from large text documents.
+
+### Azure AI Language Service
+
+Provides:
+
+* Sentiment analysis
+* Language detection
+* Key phrase extraction
+* Entity recognition
+* Question answering
+
+---
+
+# Speech AI
+
+Speech AI enables systems to process spoken language.
+
+## Speech-to-Text
+
+Converts spoken words into written text.
+
+## Text-to-Speech
+
+Converts written text into spoken audio.
+
+## Speech Translation
+
+Translates spoken language into another language.
+
+### Azure AI Speech Service
+
+Supports:
+
+* Speech recognition
+* Speech synthesis
+* Translation
+* Voice assistants
+
+---
+
+# Generative AI
+
+Generative AI creates new content such as text, images, audio, and code.
+
+Examples:
+
+* Chatbots
+* AI assistants
+* Content generation
+* Code generation
+* Image generation
+
+## Large Language Models (LLMs)
+
+LLMs are trained on vast amounts of text data and can:
+
+* Answer questions
+* Summarize information
+* Generate content
+* Translate languages
+* Write code
+
+Examples:
+
+* GPT models
+* Microsoft Copilot
+
+## Prompt Engineering
+
+Prompt engineering is the practice of designing effective instructions to obtain better AI-generated responses.
+
+Example:
+Instead of "Tell me about AI"
+
+Use:
+"Explain Artificial Intelligence for a first-year Computer Science student with examples."
+
+---
+
+# Azure OpenAI Service
+
+Azure OpenAI combines OpenAI models with Azure security and compliance features.
+
+Capabilities include:
+
+* Text generation
+* Chatbots
+* Summarization
+* Translation
+* Content creation
+* Code assistance
+
+Benefits:
+
+* Enterprise-grade security
+* Scalability
+* Responsible AI controls
+
+---
+
+# Benefits of AI
+
+* Increased productivity
+* Faster decision making
+* Improved customer experience
+* Automation of repetitive tasks
+* Better data analysis
+* Innovation and creativity
+
+---
+
+# AI-900 Exam Preparation Tips
+
+1. Understand AI concepts before memorizing services.
+2. Learn Azure AI service capabilities.
+3. Practice identifying AI workloads.
+4. Review Responsible AI principles regularly.
+5. Solve practice questions and mock exams.
+6. Focus on real-world AI use cases.
+
+---
+
+# My Learning Journey
+
+Completed:
+
+* Microsoft AI-900 Learning Path
+* Azure AI Fundamentals Concepts
+* Introduction to Machine Learning
+* Computer Vision Fundamentals
+* Natural Language Processing Fundamentals
+
+Currently Learning:
+
+* Azure Fundamentals (AZ-900)
+* Python for AI Applications
+* Cloud Computing Concepts
+* Azure AI Services
+
+Future Goals:
+
+* AI-102 Azure AI Engineer Associate
+* Machine Learning Projects
+* Generative AI Applications
+* Advanced Azure Services
+
+---
+
